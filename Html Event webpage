@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Events</title>
+        <link rel="icon" href="img/date.png">
+    </head>
+<body bgcolor="black" style="color: white;">
+    <center>
+    <h1>Upcoming Events 🗓️</h1>
+    <p>Don't miss the important events you've registered for !</p>
+    <hr>
+    </center>
+    <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Id velit earum illo dolor harum, delectus vitae corporis assumenda nihil! Ad illo error aliquid eaque a? Eaque sed adipisci at voluptas natus consequuntur error quas voluptate? Adipisci, atque dignissimos doloremque ex dolor vel aliquid eaque sint, corporis architecto blanditiis officiis harum error doloribus iusto necessitatibus excepturi nulla minima quam consequuntur sunt ipsa reiciendis! Fugiat quibusdam illum illo ducimus qui. Impedit dolorem repudiandae eum necessitatibus ab, maxime quam et quisquam assumenda eius at modi sapiente totam tempora. Aliquid deserunt, debitis ullam asperiores nisi fugit rerum odio quam distinctio nesciunt vero, explicabo fuga.
+    </p>
+    <center>
+    <img src="img/event1.png">
+    <h1>Photo Gallery</h1>
+    <h2>Free Entry | pets are Allowed</h2>
+    <p>The standard chunk of Lorem Ipsum used since the 1500 is reproduced below for those interested.Sections 1.10.32 and 1.10.33 from "de finibus Bonorum et Mallorous"by cicero are also reproduced in their exact original form, accompanied by English version from the 1914 translation by H.Rackham</p>
+    </center>
+
+    <center>
+    <img src="img/event2.png">
+    <h1>
+    <a href="https://www.myntra.com/?utm_source=dms_google&utm_medium=dms_searchbrand_cpc&utm_campaign=dms_google_searchbrand_cpc_Search_Brand_Myntra_Brand_India_BM_TROAS_SOK_New&gad_source=1&gad_campaignid=20443628324&gbraid=0AAAAADoxBh4BzUGn8HDPUuTineNM5rg34&gclid=CjwKCAiA24XJBhBXEiwAXElO3yoqIZQm67ZGut9DbX5tpFv1OCFd4PZyY1o-RMvnGAnYFA7Tp6gj5hoCtQAQAvD_BwE">Fashion Store</a>
+    </h1>
+    <h2>Free Entry | pets are Allowed</h2>
+    <p>The standard chunk of Lorem Ipsum used since the 1500 is reproduced below for those interested.Sections 1.10.32 and 1.10.33 from "de finibus Bonorum et Mallorous"by cicero are also reproduced in their exact original form, accompanied by English version from the 1914 translation by H.Rackham</p>
+    </center>
+    <hr>
+
+    <center>
+        <h1>Contact</h1>
+        <h2>+91 9361353261|eventfest@gmail.com</h2>
+    </center>
+    </body>
